@@ -17,54 +17,54 @@
 ## 1. ⚡ 账号管理与开发提效 (46 个项目)
 
 ### 1. [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer)
-- **⭐ Stars**: `62,362` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Unknown`
+- **⭐ Stars**: `62,374` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Unknown`
 - **🏷️ 标签**: `china` `indie` `indie-developer`
 - **📝 中文介绍**: 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 62,362）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 62,374）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [apache/airflow](https://github.com/apache/airflow)
-- **⭐ Stars**: `47,732` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
+- **⭐ Stars**: `47,755` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `airflow` `apache` `apache-airflow` `automation` `dag`
 - **📝 中文介绍**: 基于 Python 构建：Apache Airflow - A platform to programmatically author, schedule, and monitor workflows （技术标签: airflow, apache, apache-airflow）。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 47,732）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 47,755）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [jgm/pandoc](https://github.com/jgm/pandoc)
-- **⭐ Stars**: `47,118` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Haskell`
+- **⭐ Stars**: `47,130` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Haskell`
 - **🏷️ 标签**: `Haskell` `commonmark` `converter` `document` `markdown` `markup`
 - **📝 中文介绍**: 基于 Haskell 构建：Universal markup converter （技术标签: commonmark, converter, document）。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 47,118）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 47,130）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 4. [restic/restic](https://github.com/restic/restic)
-- **⭐ Stars**: `37,538` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Go`
+- **⭐ Stars**: `37,566` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Go`
 - **🏷️ 标签**: `Go` `backup` `dedupe` `deduplication` `restic` `secure-by-default`
 - **📝 中文介绍**: Fast, secure, efficient 备份 program。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 极致性能：使用 Go 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 37,538）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 37,566）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 5. [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager)
-- **⭐ Stars**: `34,484` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Rust`
+- **⭐ Stars**: `34,547` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Rust`
 - **🏷️ 标签**: `Rust` `account-manager` `antigravity` `CLI`
 - **📝 中文介绍**: 专业 Antigravity 账号管理与一键无缝切换桌面客户端（基于 Tauri v2 + React）。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 极致性能：使用 Rust 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 34,484）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 34,547）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 6. [testerSunshine/12306](https://github.com/testerSunshine/12306)
 - **⭐ Stars**: `33,991` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
@@ -77,44 +77,44 @@
   - 超高人气（★ 33,991）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 7. [littlecodersh/ItChat](https://github.com/littlecodersh/ItChat)
-- **⭐ Stars**: `26,444` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
+- **⭐ Stars**: `26,445` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `api` `itchat` `robot` `wechat` `API`
 - **📝 中文介绍**: A complete and graceful API for Wechat. 微信个人号接口、微信机器人及命令行微信，三十行即可自定义个人号机器人。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 标准化 API 支持：提供完善的 RESTful / gRPC 接口与清晰的接口文档规范
-  - 超高人气（★ 26,444）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 26,445）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 8. [temporalio/temporal](https://github.com/temporalio/temporal)
-- **⭐ Stars**: `24,731` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Go`
+- **⭐ Stars**: `24,766` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Go`
 - **🏷️ 标签**: `Go` `cronjob-scheduler` `distributed-cron` `distributed-systems` `durable-execution` `golang`
 - **📝 中文介绍**: 基于 Go 构建：Temporal service （技术标签: cronjob-scheduler, distributed-cron, distributed-systems）。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 极致性能：使用 Go 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 24,731）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 24,766）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 9. [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect)
-- **⭐ Stars**: `24,255` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
+- **⭐ Stars**: `24,259` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `automation` `data` `data-engineering` `data-ops` `data-science`
 - **📝 中文介绍**: Prefect is a 工作流 编排 框架 for building resilient data pipelines in Python.
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 24,255）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 24,259）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 10. [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools)
-- **⭐ Stars**: `20,685` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Rust`
+- **⭐ Stars**: `20,739` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Rust`
 - **🏷️ 标签**: `Rust` `account-manager` `ai` `antigravity` `codebuddy` `codex`
 - **📝 中文介绍**: 通用 AI IDE 账号管理工具，支持 Antigravity/Cursor/Copilot 多账号无缝切换与配额监控。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 极致性能：使用 Rust 原生编写，单二进制分发，内存占用低且启动迅速
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 20,685）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 20,739）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 11. [joke2k/faker](https://github.com/joke2k/faker)
 - **⭐ Stars**: `19,507` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
@@ -147,34 +147,34 @@
   - 超高人气（★ 14,250）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 14. [lz4/lz4](https://github.com/lz4/lz4)
-- **⭐ Stars**: `12,896` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `C`
+- **⭐ Stars**: `12,911` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `C`
 - **🏷️ 标签**: `C` `compression` `lz4`
 - **📝 中文介绍**: 基于 C 构建：Extremely Fast Compression algorithm （技术标签: c, compression, lz4）。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 极致性能：使用 C 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 12,896）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 12,911）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 15. [CoreyMSchafer/code_snippets](https://github.com/CoreyMSchafer/code_snippets)
-- **⭐ Stars**: `10,616` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Jupyter Notebook`
+- **⭐ Stars**: `10,617` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Jupyter Notebook`
 - **🏷️ 标签**: `Jupyter Notebook`
 - **📝 中文介绍**: 基于 Jupyter Notebook 开发的实用开源项目与工具 code_snippets。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 10,616）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 10,617）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 16. [Urinx/WeixinBot](https://github.com/Urinx/WeixinBot)
-- **⭐ Stars**: `7,425` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
+- **⭐ Stars**: `7,424` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `api` `web-weixin-pipeline` `wechat` `weixinbot` `wxapi`
 - **📝 中文介绍**: 网页版微信API，包含终端版微信及微信机器人。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 标准化 API 支持：提供完善的 RESTful / gRPC 接口与清晰的接口文档规范
-  - 热门高星（★ 7,425）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 7,424）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 17. [python-openxml/python-docx](https://github.com/python-openxml/python-docx)
 - **⭐ Stars**: `5,781` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
@@ -277,14 +277,14 @@
   - 热门高星（★ 1,921）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 27. [TeamWin/android_bootable_recovery](https://github.com/TeamWin/android_bootable_recovery)
-- **⭐ Stars**: `1,736` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `C++`
+- **⭐ Stars**: `1,737` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `C++`
 - **🏷️ 标签**: `C++`
 - **📝 中文介绍**: 基于 C++ 开发的实用开源项目与工具 android_bootable_recovery。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 极致性能：使用 C++ 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 1,736）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 1,737）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 28. [vmware/pyvmomi-community-samples](https://github.com/vmware/pyvmomi-community-samples)
 - **⭐ Stars**: `1,040` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Python`
@@ -317,14 +317,14 @@
   - 精选实用工具（★ 702）：针对特定垂直场景设计，解决痛点需求，小巧精悍
 
 ### 31. [pbs05/ponwrt](https://github.com/pbs05/ponwrt)
-- **⭐ Stars**: `592` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `C`
+- **⭐ Stars**: `602` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `C`
 - **🏷️ 标签**: `C`
 - **📝 中文介绍**: 基于 C 开发的实用开源项目与工具 ponwrt。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 极致性能：使用 C 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 精选实用工具（★ 592）：针对特定垂直场景设计，解决痛点需求，小巧精悍
+  - 精选实用工具（★ 602）：针对特定垂直场景设计，解决痛点需求，小巧精悍
 
 ### 32. [lemire/javaewah](https://github.com/lemire/javaewah)
 - **⭐ Stars**: `570` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `Java`
@@ -377,14 +377,14 @@
   - 精选实用工具（★ 339）：针对特定垂直场景设计，解决痛点需求，小巧精悍
 
 ### 37. [powturbo/Turbo-Run-Length-Encoding](https://github.com/powturbo/Turbo-Run-Length-Encoding)
-- **⭐ Stars**: `288` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `C`
+- **⭐ Stars**: `289` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `C`
 - **🏷️ 标签**: `C` `avx2` `benchmark` `c-plus-plus` `java` `rle`
 - **📝 中文介绍**: 基于 C 构建：TurboRLE-Fastest Run Length Encoding （技术标签: avx2, benchmark, c）。
 - **✨ 核心功能与亮点**:
   - 【账号管理与开发提效】专精领域：专注解决 账号管理与开发提效 场景下的核心需求与工程实践
   - 极致性能：使用 C 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 精选实用工具（★ 288）：针对特定垂直场景设计，解决痛点需求，小巧精悍
+  - 精选实用工具（★ 289）：针对特定垂直场景设计，解决痛点需求，小巧精悍
 
 ### 38. [Ash258/Shovel-Ash258](https://github.com/Ash258/Shovel-Ash258)
 - **⭐ Stars**: `237` | **二级分类**: ⚡ `账号管理与开发提效` | **语言**: `PowerShell`
@@ -480,134 +480,134 @@
 ## 2. 💻 终端工具与 TUI (38 个项目)
 
 ### 1. [n8n-io/n8n](https://github.com/n8n-io/n8n)
-- **⭐ Stars**: `212,407` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `TypeScript`
+- **⭐ Stars**: `212,517` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `ai` `apis` `automation` `cli` `data-flow`
 - **📝 中文介绍**: Fair-code 工作流 自动化 platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 超高人气（★ 212,407）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 212,517）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)
-- **⭐ Stars**: `190,875` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Shell`
+- **⭐ Stars**: `190,915` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Shell`
 - **🏷️ 标签**: `Shell` `cli` `cli-app` `oh-my-zsh` `oh-my-zsh-plugin` `oh-my-zsh-theme`
 - **📝 中文介绍**: 🙃 A delightful, community-driven 框架 for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, Docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your 命令行 feeling like home.
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 脚本化一键执行：跨环境无缝适配，免复杂安装配置，支持一键自动化脚本部署
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 超高人气（★ 190,875）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 190,915）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)
-- **⭐ Stars**: `84,158` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Go`
+- **⭐ Stars**: `84,207` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Go`
 - **🏷️ 标签**: `Go` `cli` `git` `terminal` `CLI`
 - **📝 中文介绍**: 基于 Go 构建：simple terminal UI for git commands （技术标签: cli, git, terminal）。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 极致性能：使用 Go 原生编写，单二进制分发，内存占用低且启动迅速
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 超高人气（★ 84,158）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 84,207）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 4. [certbot/certbot](https://github.com/certbot/certbot)
-- **⭐ Stars**: `33,350` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
+- **⭐ Stars**: `33,351` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `acme` `acme-client` `certbot` `certificate` `letsencrypt`
 - **📝 中文介绍**: Certbot is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your 服务端. It can also act as a 客户端 for any other CA that uses the ACME protocol.
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 33,350）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 33,351）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 5. [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2)
-- **⭐ Stars**: `32,628` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
+- **⭐ Stars**: `32,634` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `automation` `cli` `json` `money` `outreach`
 - **📝 中文介绍**: 基于 Python 构建：Automate the process of making money online. （技术标签: automation, cli, json）。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 超高人气（★ 32,628）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 32,634）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 6. [google/python-fire](https://github.com/google/python-fire)
-- **⭐ Stars**: `28,229` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
+- **⭐ Stars**: `28,231` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `cli` `CLI`
 - **📝 中文介绍**: Python Fire is a 库 for automatically generating 命令行 interfaces (CLIs) from absolutely any Python object.
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 超高人气（★ 28,229）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 28,231）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 7. [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI)
-- **⭐ Stars**: `27,319` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `C#`
+- **⭐ Stars**: `27,338` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `C#`
 - **🏷️ 标签**: `C#` `chocolatey` `cli` `npm` `package` `package-manager`
 - **📝 中文介绍**: UniGetUI: The Graphical 界面 for your package managers. Could be terribly described as a 包管理器 管理器 to manage your package managers。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 超高人气（★ 27,319）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 27,338）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 8. [allinurl/goaccess](https://github.com/allinurl/goaccess)
-- **⭐ Stars**: `21,163` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `C`
+- **⭐ Stars**: `21,167` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `C`
 - **🏷️ 标签**: `C` `analytics` `apache` `caddy` `cli` `command-line`
 - **📝 中文介绍**: GoAccess is a 实时 web log 分析器 and interactive viewer that runs in a terminal in *nix systems or through your browser.
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 极致性能：使用 C 原生编写，单二进制分发，内存占用低且启动迅速
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 超高人气（★ 21,163）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 21,167）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 9. [nhn/tui.editor](https://github.com/nhn/tui.editor)
-- **⭐ Stars**: `17,982` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `TypeScript`
+- **⭐ Stars**: `17,983` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `chart` `commonmark` `documentation` `editor` `frontend`
 - **📝 中文介绍**: 基于 TypeScript 构建：🍞📝 Markdown WYSIWYG Editor. GFM Standard + Chart & UML Extensible. （技术标签: chart, commonmark, documentation）。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 17,982）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 17,983）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 10. [commitizen/cz-cli](https://github.com/commitizen/cz-cli)
-- **⭐ Stars**: `17,502` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `JavaScript`
+- **⭐ Stars**: `17,504` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `JavaScript`
 - **🏷️ 标签**: `JavaScript` `command-line` `commit-hooks` `commitizen` `commitizen-adapter` `git`
 - **📝 中文介绍**: commitizen 命令行 utility. #BlackLivesMatter。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 JavaScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 17,502）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 17,504）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
-### 11. [aio-libs/aiohttp](https://github.com/aio-libs/aiohttp)
-- **⭐ Stars**: `16,623` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
-- **🏷️ 标签**: `Python` `aiohttp` `async` `asyncio` `hacktoberfest` `http`
-- **📝 中文介绍**: 异步 HTTP 客户端/服务端 框架 for asyncio and Python。
-- **✨ 核心功能与亮点**:
-  - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
-  - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
-  - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 16,623）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
-
-### 12. [cryptomator/cryptomator](https://github.com/cryptomator/cryptomator)
-- **⭐ Stars**: `16,620` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Java`
+### 11. [cryptomator/cryptomator](https://github.com/cryptomator/cryptomator)
+- **⭐ Stars**: `16,627` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Java`
 - **🏷️ 标签**: `Java` `cloud-storage` `crypto` `cryptography` `cryptomator` `encryption`
 - **📝 中文介绍**: Cryptomator for Windows, macOS, and Linux: Secure 客户端-side encryption for your cloud 存储, ensuring privacy and control over your data.
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 企业级稳健架构：基于 Java 企业级生态，具备成熟的依赖生态与严谨的类型系统
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 16,620）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 16,627）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+
+### 12. [aio-libs/aiohttp](https://github.com/aio-libs/aiohttp)
+- **⭐ Stars**: `16,624` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
+- **🏷️ 标签**: `Python` `aiohttp` `async` `asyncio` `hacktoberfest` `http`
+- **📝 中文介绍**: 异步 HTTP 客户端/服务端 框架 for asyncio and Python。
+- **✨ 核心功能与亮点**:
+  - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
+  - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
+  - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
+  - 超高人气（★ 16,624）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 13. [encode/httpx](https://github.com/encode/httpx)
-- **⭐ Stars**: `15,880` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
+- **⭐ Stars**: `15,894` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `asyncio` `http` `trio` `CLI`
 - **📝 中文介绍**: next generation HTTP 客户端 for Python. 🦋。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 15,880）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 15,894）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 14. [mail-in-a-box/mailinabox](https://github.com/mail-in-a-box/mailinabox)
 - **⭐ Stars**: `15,485` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
@@ -620,54 +620,54 @@
   - 超高人气（★ 15,485）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 15. [kopia/kopia](https://github.com/kopia/kopia)
-- **⭐ Stars**: `14,872` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Go`
+- **⭐ Stars**: `14,922` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Go`
 - **🏷️ 标签**: `Go` `backup` `cloud` `deduplication` `encryption` `google-cloud-storage`
 - **📝 中文介绍**: 跨平台 备份 tool for Windows, macOS & Linux with fast, incremental backups, 客户端-side end-to-end encryption, compression and data deduplication. 命令行工具 and 图形界面 included.
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 极致性能：使用 Go 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 14,872）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 14,922）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 16. [FreeRDP/FreeRDP](https://github.com/FreeRDP/FreeRDP)
-- **⭐ Stars**: `14,062` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `C`
+- **⭐ Stars**: `14,065` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `C`
 - **🏷️ 标签**: `C` `android` `freerdp` `library` `rdp` `rdp-client`
 - **📝 中文介绍**: FreeRDP is a free remote desktop protocol 库 and clients。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 极致性能：使用 C 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 14,062）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 14,065）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 17. [hatoo/oha](https://github.com/hatoo/oha)
-- **⭐ Stars**: `10,764` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Rust`
+- **⭐ Stars**: `10,768` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Rust`
 - **🏷️ 标签**: `Rust` `benchmark` `cli` `command-line` `http` `http2`
 - **📝 中文介绍**: Ohayou(おはよう), HTTP load 生成器, inspired by rakyll/hey with 终端界面 animation.
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 极致性能：使用 Rust 原生编写，单二进制分发，内存占用低且启动迅速
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 超高人气（★ 10,764）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 10,768）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 18. [taojy123/KeymouseGo](https://github.com/taojy123/KeymouseGo)
-- **⭐ Stars**: `10,676` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
+- **⭐ Stars**: `10,680` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `automate` `keyboard` `mouse` `simulation` `CLI`
 - **📝 中文介绍**: 类似按键精灵的鼠标键盘录制和自动化操作 模拟点击和键入。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 10,676）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 10,680）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 19. [houtianze/bypy](https://github.com/houtianze/bypy)
-- **⭐ Stars**: `8,588` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
+- **⭐ Stars**: `8,587` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `CLI`
 - **📝 中文介绍**: Python client for Baidu Yun (Personal Cloud Storage) 百度云/百度网盘Python客户端。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 8,588）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 8,587）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 20. [gorakhargosh/watchdog](https://github.com/gorakhargosh/watchdog)
 - **⭐ Stars**: `7,464` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
@@ -680,74 +680,74 @@
   - 热门高星（★ 7,464）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 21. [humhub/humhub](https://github.com/humhub/humhub)
-- **⭐ Stars**: `6,795` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `PHP`
+- **⭐ Stars**: `6,796` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `PHP`
 - **🏷️ 标签**: `PHP` `awesome` `enterprise-social-networks` `humhub` `ldap` `social-network`
 - **📝 中文介绍**: HumHub is an 开源 Enterprise Social Network. Easy to install, intuitive to use and extendable with countless freely available modules.
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 快速开发与交付：基于成熟 PHP 生态框架，适合敏捷业务迭代与高性价比部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 6,795）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 6,796）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 22. [sourcegit-org/sourcegit](https://github.com/sourcegit-org/sourcegit)
-- **⭐ Stars**: `6,599` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `C#`
+- **⭐ Stars**: `6,607` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `C#`
 - **🏷️ 标签**: `C#` `cross-platform` `git` `git-gui` `gui` `CLI`
 - **📝 中文介绍**: Windows/macOS/Linux 图形界面 客户端 for GIT users。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 6,599）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 6,607）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 23. [netless-io/flat](https://github.com/netless-io/flat)
-- **⭐ Stars**: `6,443` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `TypeScript`
+- **⭐ Stars**: `6,444` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `agora` `agora-flat` `cloud-recording` `e-class` `e-learning`
 - **📝 中文介绍**: Project flat is the Web, Windows and macOS 客户端 of Agora Flat 开源 classroom.
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 6,443）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 6,444）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 24. [prasathmani/tinyfilemanager](https://github.com/prasathmani/tinyfilemanager)
-- **⭐ Stars**: `6,021` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `PHP`
+- **⭐ Stars**: `6,022` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `PHP`
 - **🏷️ 标签**: `PHP` `code-editor` `file-browser` `file-explorer` `file-management-system` `file-manager`
 - **📝 中文介绍**: Single-file PHP file 管理器, browser and manage your files efficiently and easily with tinyfilemanager。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 快速开发与交付：基于成熟 PHP 生态框架，适合敏捷业务迭代与高性价比部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 6,021）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 6,022）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 25. [restatedev/restate](https://github.com/restatedev/restate)
-- **⭐ Stars**: `4,752` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Rust`
+- **⭐ Stars**: `4,756` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Rust`
 - **🏷️ 标签**: `Rust` `async-await` `cli` `consistent-state` `distributed-systems` `durable-execution`
 - **📝 中文介绍**: 基于 Rust 构建：Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD. （技术标签: async-await, cli, consistent-state）。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 极致性能：使用 Rust 原生编写，单二进制分发，内存占用低且启动迅速
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 热门高星（★ 4,752）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 4,756）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 26. [Hanson/vbot](https://github.com/Hanson/vbot)
-- **⭐ Stars**: `4,634` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `PHP`
+- **⭐ Stars**: `4,636` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `PHP`
 - **🏷️ 标签**: `PHP` `robot` `wechat` `weixin` `CLI` `API`
 - **📝 中文介绍**: weixin-cli,qiwei-cli,微信，企微，机器人，企业微信，企微机器人，微信机器人，ipad协议，视频号下载，聚合聊天，RPA，协议，hook，逆向，群发，自动回复，API对接，稳定防封全语言通用，企业定制/SCRM/SAAS专用。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 快速开发与交付：基于成熟 PHP 生态框架，适合敏捷业务迭代与高性价比部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 4,634）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 4,636）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 27. [kimmknight/remoteapptool](https://github.com/kimmknight/remoteapptool)
-- **⭐ Stars**: `4,034` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Visual Basic .NET`
+- **⭐ Stars**: `4,035` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Visual Basic .NET`
 - **🏷️ 标签**: `Visual Basic .NET` `manage-remoteapps` `msi-files` `rdp` `rdp-files` `remote-desktop`
 - **📝 中文介绍**: Create and manage RemoteApps hosted on Windows 7, 8, 10, 11, XP and 服务端. Generate RDP and MSI files for clients.
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 4,034）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 4,035）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 28. [overtrue/easy-sms](https://github.com/overtrue/easy-sms)
 - **⭐ Stars**: `3,336` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `PHP`
@@ -760,14 +760,14 @@
   - 热门高星（★ 3,336）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 29. [nyakang/nyaterm](https://github.com/nyakang/nyaterm)
-- **⭐ Stars**: `2,704` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Rust`
+- **⭐ Stars**: `2,724` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Rust`
 - **🏷️ 标签**: `Rust` `gpui` `otp` `serialport` `sftp` `sftp-client`
 - **📝 中文介绍**: 基于 Rust 构建：modern remote terminal workspace （技术标签: gpui, otp, serialport）。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 极致性能：使用 Rust 原生编写，单二进制分发，内存占用低且启动迅速
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 热门高星（★ 2,704）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 2,724）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 30. [jselbie/stunserver](https://github.com/jselbie/stunserver)
 - **⭐ Stars**: `1,620` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `C++`
@@ -780,14 +780,14 @@
   - 热门高星（★ 1,620）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 31. [ivan-hc/AM](https://github.com/ivan-hc/AM)
-- **⭐ Stars**: `1,475` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Shell`
+- **⭐ Stars**: `1,476` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Shell`
 - **🏷️ 标签**: `Shell` `am` `appimage` `appimage-collection` `appimage-repository` `appman`
 - **📝 中文介绍**: AppImage 包管理器: AppImage sandboxing, local and system installation, update all AppImages, an extensible 数据库 of AppImages and portable apps, lists for AppImages and other GNU/Linux binaries, integrate AppImages by drag/drop or install unlisted AppImages, conversion of old AppImage types... and more! Manage AppImages like never before!。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 脚本化一键执行：跨环境无缝适配，免复杂安装配置，支持一键自动化脚本部署
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 热门高星（★ 1,475）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 1,476）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 32. [EventSource/eventsource](https://github.com/EventSource/eventsource)
 - **⭐ Stars**: `1,163` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `TypeScript`
@@ -830,14 +830,14 @@
   - 精选实用工具（★ 798）：针对特定垂直场景设计，解决痛点需求，小巧精悍
 
 ### 36. [srevinsaju/zap](https://github.com/srevinsaju/zap)
-- **⭐ Stars**: `608` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Go`
+- **⭐ Stars**: `609` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Go`
 - **🏷️ 标签**: `Go` `appimage` `cli` `desktop` `golang` `hacktoberfest`
 - **📝 中文介绍**: :zap: Delightful AppImage 包管理器。
 - **✨ 核心功能与亮点**:
   - 【终端工具与 TUI】专精领域：专注解决 终端工具与 TUI 场景下的核心需求与工程实践
   - 极致性能：使用 Go 原生编写，单二进制分发，内存占用低且启动迅速
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 精选实用工具（★ 608）：针对特定垂直场景设计，解决痛点需求，小巧精悍
+  - 精选实用工具（★ 609）：针对特定垂直场景设计，解决痛点需求，小巧精悍
 
 ### 37. [Snawoot/rsp](https://github.com/Snawoot/rsp)
 - **⭐ Stars**: `359` | **二级分类**: 💻 `终端工具与 TUI` | **语言**: `Python`
@@ -863,74 +863,74 @@
 ## 3. 🖥️ 系统增强与桌面工具 (16 个项目)
 
 ### 1. [microsoft/PowerToys](https://github.com/microsoft/PowerToys)
-- **⭐ Stars**: `141,521` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `C`
+- **⭐ Stars**: `141,583` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `C`
 - **🏷️ 标签**: `C` `advanced-paste` `color-picker` `command-palette` `desktop` `fancyzones`
 - **📝 中文介绍**: Microsoft PowerToys is 精选合集： utilities that supercharge productivity and customization on Windows。
 - **✨ 核心功能与亮点**:
   - 【系统增强与桌面工具】专精领域：专注解决 系统增强与桌面工具 场景下的核心需求与工程实践
   - 极致性能：使用 C 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 141,521）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 141,583）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [Atlas-OS/Atlas](https://github.com/Atlas-OS/Atlas)
-- **⭐ Stars**: `22,320` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `PowerShell`
+- **⭐ Stars**: `22,348` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `PowerShell`
 - **🏷️ 标签**: `PowerShell` `atlas` `atlasos` `debloat` `fps` `gaming`
 - **📝 中文介绍**: open and 轻量级 modification to Windows, designed to optimise performance, privacy and usability.
 - **✨ 核心功能与亮点**:
   - 【系统增强与桌面工具】专精领域：专注解决 系统增强与桌面工具 场景下的核心需求与工程实践
   - 脚本化一键执行：跨环境无缝适配，免复杂安装配置，支持一键自动化脚本部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 22,320）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 22,348）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [winsw/winsw](https://github.com/winsw/winsw)
-- **⭐ Stars**: `14,468` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `C#`
+- **⭐ Stars**: `14,471` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `C#`
 - **🏷️ 标签**: `C#` `csharp` `dotnet` `hacktoberfest` `nuget` `windows-service`
 - **📝 中文介绍**: 基于 C# 构建：wrapper executable that can run any executable as a Windows service, in a permissive license. （技术标签: csharp, dotnet, hacktoberfest）。
 - **✨ 核心功能与亮点**:
   - 【系统增强与桌面工具】专精领域：专注解决 系统增强与桌面工具 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 14,468）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 14,471）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 4. [VirtualDrivers/Virtual-Display-Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver)
-- **⭐ Stars**: `10,713` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `C++`
+- **⭐ Stars**: `10,721` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `C++`
 - **🏷️ 标签**: `C++` `display` `display-driver` `displays` `driver` `drivers`
 - **📝 中文介绍**: 基于 C++ 构建：Add virtual monitors to your windows 10/11 device! Works with VR, OBS, Sunshine, and/or any desktop sharing software. （技术标签: display, display-driver, displays）。
 - **✨ 核心功能与亮点**:
   - 【系统增强与桌面工具】专精领域：专注解决 系统增强与桌面工具 场景下的核心需求与工程实践
   - 极致性能：使用 C++ 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 10,713）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 10,721）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 5. [winfsp/winfsp](https://github.com/winfsp/winfsp)
-- **⭐ Stars**: `9,077` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `C`
+- **⭐ Stars**: `9,081` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `C`
 - **🏷️ 标签**: `C` `driver` `filesystem` `fuse` `gplv3` `kernel`
 - **📝 中文介绍**: 基于 C 构建：Windows File System Proxy - FUSE for Windows （技术标签: driver, filesystem, fuse）。
 - **✨ 核心功能与亮点**:
   - 【系统增强与桌面工具】专精领域：专注解决 系统增强与桌面工具 场景下的核心需求与工程实践
   - 极致性能：使用 C 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 9,077）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 9,081）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 6. [PowerShell/Win32-OpenSSH](https://github.com/PowerShell/Win32-OpenSSH)
-- **⭐ Stars**: `8,393` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `Unknown`
+- **⭐ Stars**: `8,394` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `Unknown`
 - **🏷️ 标签**: `c` `ssh` `windows`
 - **📝 中文介绍**: 基于 多语言 构建：Win32 port of OpenSSH （技术标签: c, ssh, windows）。
 - **✨ 核心功能与亮点**:
   - 【系统增强与桌面工具】专精领域：专注解决 系统增强与桌面工具 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 8,393）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 8,394）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 7. [dorssel/usbipd-win](https://github.com/dorssel/usbipd-win)
-- **⭐ Stars**: `6,349` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `C#`
+- **⭐ Stars**: `6,351` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `C#`
 - **🏷️ 标签**: `C#` `hyper-v` `usb` `usbip` `usbip-win` `usbipd`
 - **📝 中文介绍**: 基于 C# 构建：Windows software for sharing locally connected USB devices to other machines, including Hyper-V guests and WSL 2. （技术标签: hyper-v, usb, usbip）。
 - **✨ 核心功能与亮点**:
   - 【系统增强与桌面工具】专精领域：专注解决 系统增强与桌面工具 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 6,349）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 6,351）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 8. [W4RH4WK/Debloat-Windows-10](https://github.com/W4RH4WK/Debloat-Windows-10)
 - **⭐ Stars**: `6,129` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `PowerShell`
@@ -943,24 +943,24 @@
   - 热门高星（★ 6,129）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 9. [Devolutions/IronRDP](https://github.com/Devolutions/IronRDP)
-- **⭐ Stars**: `3,358` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `Rust`
+- **⭐ Stars**: `3,359` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `Rust`
 - **🏷️ 标签**: `Rust` `rdp` `GUI/WebUI`
 - **📝 中文介绍**: 基于 Rust 构建：Rust implementation of the Microsoft Remote Desktop Protocol (RDP) （技术标签: rdp, rust）。
 - **✨ 核心功能与亮点**:
   - 【系统增强与桌面工具】专精领域：专注解决 系统增强与桌面工具 场景下的核心需求与工程实践
   - 极致性能：使用 Rust 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 3,358）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 3,359）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 10. [Xpra-org/xpra](https://github.com/Xpra-org/xpra)
-- **⭐ Stars**: `3,090` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `Python`
+- **⭐ Stars**: `3,091` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `network-access` `remote-app` `remote-desktop` `GUI/WebUI`
 - **📝 中文介绍**: 基于 Python 构建：Persistent remote applications for X11; screen sharing for X11, MacOS and MSWindows. （技术标签: network-access, remote-app, remote-desktop）。
 - **✨ 核心功能与亮点**:
   - 【系统增强与桌面工具】专精领域：专注解决 系统增强与桌面工具 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 3,090）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 3,091）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 11. [pallets-eco/blinker](https://github.com/pallets-eco/blinker)
 - **⭐ Stars**: `2,118` | **二级分类**: 🖥️ `系统增强与桌面工具` | **语言**: `Python`
@@ -1026,44 +1026,44 @@
 ## 4. 🔧 开发规范与代码管理 (10 个项目)
 
 ### 1. [jashkenas/underscore](https://github.com/jashkenas/underscore)
-- **⭐ Stars**: `27,292` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `JavaScript`
+- **⭐ Stars**: `27,290` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `JavaScript`
 - **🏷️ 标签**: `JavaScript`
 - **📝 中文介绍**: 基于 JavaScript 构建：JavaScript's utility _ belt。
 - **✨ 核心功能与亮点**:
   - 【开发规范与代码管理】专精领域：专注解决 开发规范与代码管理 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 JavaScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 27,292）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 27,290）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [YerongAI/Office-Tool](https://github.com/YerongAI/Office-Tool)
-- **⭐ Stars**: `14,833` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `PowerShell`
+- **⭐ Stars**: `14,837` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `PowerShell`
 - **🏷️ 标签**: `PowerShell` `msoffice` `msproject` `office` `office-365` `office-tools`
 - **📝 中文介绍**: 基于 PowerShell 构建：Office Tool Plus localization projects. （技术标签: msoffice, msproject, office）。
 - **✨ 核心功能与亮点**:
   - 【开发规范与代码管理】专精领域：专注解决 开发规范与代码管理 场景下的核心需求与工程实践
   - 脚本化一键执行：跨环境无缝适配，免复杂安装配置，支持一键自动化脚本部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 14,833）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 14,837）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [phpstan/phpstan](https://github.com/phpstan/phpstan)
-- **⭐ Stars**: `14,174` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `PHP`
+- **⭐ Stars**: `14,175` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `PHP`
 - **🏷️ 标签**: `PHP` `php7` `phpstan` `static-analysis` `static-analyzer` `static-code-analysis`
 - **📝 中文介绍**: 基于 PHP 构建：PHP Static Analysis Tool - discover bugs in your code without running it! （技术标签: php, php7, phpstan）。
 - **✨ 核心功能与亮点**:
   - 【开发规范与代码管理】专精领域：专注解决 开发规范与代码管理 场景下的核心需求与工程实践
   - 快速开发与交付：基于成熟 PHP 生态框架，适合敏捷业务迭代与高性价比部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 14,174）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 14,175）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 4. [HaxeFoundation/haxe](https://github.com/HaxeFoundation/haxe)
-- **⭐ Stars**: `6,967` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `Haxe`
+- **⭐ Stars**: `6,970` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `Haxe`
 - **🏷️ 标签**: `Haxe` `compiler` `cross-platform` `jvm-languages` `language` `macros`
 - **📝 中文介绍**: Haxe - The 跨平台 工具包。
 - **✨ 核心功能与亮点**:
   - 【开发规范与代码管理】专精领域：专注解决 开发规范与代码管理 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 6,967）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 6,970）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 5. [nodegit/nodegit](https://github.com/nodegit/nodegit)
 - **⭐ Stars**: `5,753` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `JavaScript`
@@ -1086,24 +1086,24 @@
   - 热门高星（★ 5,630）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 7. [Yqnn/svg-path-editor](https://github.com/Yqnn/svg-path-editor)
-- **⭐ Stars**: `5,357` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `TypeScript`
+- **⭐ Stars**: `5,358` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `svg` `svg-editor` `svg-parser` `svg-path`
 - **📝 中文介绍**: 基于 TypeScript 构建：Online editor to create and manipulate SVG paths （技术标签: svg, svg-editor, svg-parser）。
 - **✨ 核心功能与亮点**:
   - 【开发规范与代码管理】专精领域：专注解决 开发规范与代码管理 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 5,357）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 5,358）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 8. [git-cola/git-cola](https://github.com/git-cola/git-cola)
-- **⭐ Stars**: `2,591` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `Python`
+- **⭐ Stars**: `2,592` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `cross-platform-gui` `debian` `diff` `editor` `git`
 - **📝 中文介绍**: git-cola: The highly caffeinated Git 图形界面。
 - **✨ 核心功能与亮点**:
   - 【开发规范与代码管理】专精领域：专注解决 开发规范与代码管理 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 2,591）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 2,592）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 9. [liexusong/php-beast](https://github.com/liexusong/php-beast)
 - **⭐ Stars**: `1,737` | **二级分类**: 🔧 `开发规范与代码管理` | **语言**: `C`
@@ -1129,62 +1129,62 @@
 ## 5. 📥 下载器与传输工具 (6 个项目)
 
 ### 1. [syncthing/syncthing](https://github.com/syncthing/syncthing)
-- **⭐ Stars**: `90,990` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `Go`
+- **⭐ Stars**: `91,055` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `Go`
 - **🏷️ 标签**: `Go` `p2p` `peer-to-peer` `synchronization`
 - **📝 中文介绍**: 开源 Continuous File Synchronization。
 - **✨ 核心功能与亮点**:
   - 【下载器与传输工具】专精领域：专注解决 下载器与传输工具 场景下的核心需求与工程实践
   - 极致性能：使用 Go 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 90,990）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 91,055）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)
-- **⭐ Stars**: `42,048` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `C++`
+- **⭐ Stars**: `42,081` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `C++`
 - **🏷️ 标签**: `C++` `bittorrent` `bittorrent-client` `c-plus-plus` `crossplatform` `torrent`
 - **📝 中文介绍**: qBittorrent BitTorrent 客户端。
 - **✨ 核心功能与亮点**:
   - 【下载器与传输工具】专精领域：专注解决 下载器与传输工具 场景下的核心需求与工程实践
   - 极致性能：使用 C++ 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 42,048）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 42,081）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [httpie/cli](https://github.com/httpie/cli)
-- **⭐ Stars**: `38,769` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `Python`
+- **⭐ Stars**: `38,773` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `api` `api-client` `api-testing` `cli` `client`
 - **📝 中文介绍**: 🥧 HTTPie 命令行工具 — modern, user-friendly 命令行 HTTP 客户端 for the API era. JSON support, colors, sessions, downloads, plugins & more.
 - **✨ 核心功能与亮点**:
   - 【下载器与传输工具】专精领域：专注解决 下载器与传输工具 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - CLI 命令行交互：支持丰富参数配置与管道输入输出，易于集成进脚本与 CI/CD 流水线
-  - 超高人气（★ 38,769）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 38,773）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 4. [transmission/transmission](https://github.com/transmission/transmission)
-- **⭐ Stars**: `15,489` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `C++`
+- **⭐ Stars**: `15,490` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `C++`
 - **🏷️ 标签**: `C++` `CLI`
 - **📝 中文介绍**: Official Transmission BitTorrent 客户端 repository。
 - **✨ 核心功能与亮点**:
   - 【下载器与传输工具】专精领域：专注解决 下载器与传输工具 场景下的核心需求与工程实践
   - 极致性能：使用 C++ 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 15,489）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 15,490）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 5. [python-trio/trio](https://github.com/python-trio/trio)
-- **⭐ Stars**: `7,367` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `Python`
+- **⭐ Stars**: `7,369` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `async` `async-await` `io` `networking` `structured-concurrency`
 - **📝 中文介绍**: Trio – a friendly Python 库 for async concurrency and I/O。
 - **✨ 核心功能与亮点**:
   - 【下载器与传输工具】专精领域：专注解决 下载器与传输工具 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 7,367）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 7,369）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 6. [rsnapshot/rsnapshot](https://github.com/rsnapshot/rsnapshot)
-- **⭐ Stars**: `3,692` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `Perl`
+- **⭐ Stars**: `3,694` | **二级分类**: 📥 `下载器与传输工具` | **语言**: `Perl`
 - **🏷️ 标签**: `Perl` `backup` `rsnapshot` `rsync`
 - **📝 中文介绍**: 基于 Perl 构建：tool for backing up your data using rsync (if you want to get help, use https://lists.sourceforge.net/lists/listinfo/rsnapshot-discuss) （技术标签: backup, perl, rsnapshot）。
 - **✨ 核心功能与亮点**:
   - 【下载器与传输工具】专精领域：专注解决 下载器与传输工具 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 3,692）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 3,694）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
