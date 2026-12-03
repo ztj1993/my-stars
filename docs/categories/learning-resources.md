@@ -14,64 +14,64 @@
 ## 1. 🌟 Awesome 精选合集 (20 个项目)
 
 ### 1. [public-apis/public-apis](https://github.com/public-apis/public-apis)
-- **⭐ Stars**: `502,635` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Python`
+- **⭐ Stars**: `502,825` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `api` `apis` `dataset` `development` `free`
 - **📝 中文介绍**: 基于 Python 构建：collective list of free APIs （技术标签: api, apis, dataset）。
 - **✨ 核心功能与亮点**:
   - 【Awesome 精选合集】专精领域：专注解决 Awesome 精选合集 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 标准化 API 支持：提供完善的 RESTful / gRPC 接口与清晰的接口文档规范
-  - 超高人气（★ 502,635）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 502,825）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [vinta/awesome-python](https://github.com/vinta/awesome-python)
-- **⭐ Stars**: `338,597` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Python`
+- **⭐ Stars**: `338,806` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `awesome` `awesome-list` `python-frameworks` `python-libraries` `python-tools`
 - **📝 中文介绍**: 基于 Python 构建：definitive list that answers "I want to do X in Python, which tool should I use?" （技术标签: awesome, awesome-list, python）。
 - **✨ 核心功能与亮点**:
   - 【Awesome 精选合集】专精领域：专注解决 Awesome 精选合集 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 338,597）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 338,806）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub)
-- **⭐ Stars**: `192,594` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Python`
+- **⭐ Stars**: `192,777` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `awesome` `github` `hellogithub`
 - **📝 中文介绍**: :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.
 - **✨ 核心功能与亮点**:
   - 【Awesome 精选合集】专精领域：专注解决 Awesome 精选合集 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 192,594）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 192,777）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 4. [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code)
-- **⭐ Stars**: `129,656` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `JavaScript`
+- **⭐ Stars**: `129,664` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `JavaScript`
 - **🏷️ 标签**: `JavaScript` `astro` `awesome-list` `css` `education` `es6-javascript`
 - **📝 中文介绍**: 基于 JavaScript 构建：Coding articles to level up your development skills （技术标签: astro, awesome-list, css）。
 - **✨ 核心功能与亮点**:
   - 【Awesome 精选合集】专精领域：专注解决 Awesome 精选合集 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 JavaScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 129,656）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 129,664）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 5. [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
-- **⭐ Stars**: `98,741` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Unknown`
+- **⭐ Stars**: `98,782` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Unknown`
 - **🏷️ 标签**: `ai` `mcp`
 - **📝 中文介绍**: 精选的模型上下文协议（MCP）服务端与生态工具资源大合集。
 - **✨ 核心功能与亮点**:
   - 【Awesome 精选合集】专精领域：专注解决 Awesome 精选合集 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 98,741）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 98,782）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 6. [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability)
-- **⭐ Stars**: `76,177` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Unknown`
+- **⭐ Stars**: `76,198` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Unknown`
 - **🏷️ 标签**: `architecture` `awesome` `awesome-list` `backend` `big-data` `computer-science`
 - **📝 中文介绍**: 基于 多语言 构建：Patterns of Scalable, Reliable, and Performant Large-Scale Systems （技术标签: architecture, awesome, awesome-list）。
 - **✨ 核心功能与亮点**:
   - 【Awesome 精选合集】专精领域：专注解决 Awesome 精选合集 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 76,177）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 76,198）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 7. [slatedocs/slate](https://github.com/slatedocs/slate)
 - **⭐ Stars**: `35,975` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Unknown`
@@ -94,34 +94,34 @@
   - 超高人气（★ 17,451）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 9. [jupyter/jupyter](https://github.com/jupyter/jupyter)
-- **⭐ Stars**: `15,363` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Python`
+- **⭐ Stars**: `15,365` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Python`
 - **🏷️ 标签**: `Python`
 - **📝 中文介绍**: 基于 Python 构建：Jupyter metapackage for installation and documentation。
 - **✨ 核心功能与亮点**:
   - 【Awesome 精选合集】专精领域：专注解决 Awesome 精选合集 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 15,363）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 15,365）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 10. [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql)
-- **⭐ Stars**: `15,178` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Unknown`
+- **⭐ Stars**: `15,179` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Unknown`
 - **🏷️ 标签**: `awesome` `awesome-list` `graphql` `list`
 - **📝 中文介绍**: 基于 多语言 构建：Awesome list of GraphQL （技术标签: awesome, awesome-list, graphql）。
 - **✨ 核心功能与亮点**:
   - 【Awesome 精选合集】专精领域：专注解决 Awesome 精选合集 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 15,178）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 15,179）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 11. [humiaozuzu/awesome-flask](https://github.com/humiaozuzu/awesome-flask)
-- **⭐ Stars**: `12,815` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Unknown`
+- **⭐ Stars**: `12,814` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Unknown`
 - **🏷️ 标签**: `awesome` `awesome-list` `flask` `flask-resources` `python`
 - **📝 中文介绍**: 精选合集： awesome Flask resources and plugins。
 - **✨ 核心功能与亮点**:
   - 【Awesome 精选合集】专精领域：专注解决 Awesome 精选合集 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 12,815）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 12,814）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 12. [Atarity/deploy-your-own-saas](https://github.com/Atarity/deploy-your-own-saas)
 - **⭐ Stars**: `10,231` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Python`
@@ -174,14 +174,14 @@
   - 热门高星（★ 3,215）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 17. [ypwhs/captcha_break](https://github.com/ypwhs/captcha_break)
-- **⭐ Stars**: `2,819` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Jupyter Notebook`
+- **⭐ Stars**: `2,818` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Jupyter Notebook`
 - **🏷️ 标签**: `Jupyter Notebook` `captcha` `captcha-breaking` `crnn` `ctc-loss` `deep-learning`
 - **📝 中文介绍**: 验证码识别。
 - **✨ 核心功能与亮点**:
   - 【Awesome 精选合集】专精领域：专注解决 Awesome 精选合集 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 2,819）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 2,818）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 18. [hastagAB/Awesome-Python-Scripts](https://github.com/hastagAB/Awesome-Python-Scripts)
 - **⭐ Stars**: `2,435` | **二级分类**: 🌟 `Awesome 精选合集` | **语言**: `Python`
@@ -217,44 +217,44 @@
 ## 2. 📖 学习路线与实战指南 (6 个项目)
 
 ### 1. [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)
-- **⭐ Stars**: `380,099` | **二级分类**: 📖 `学习路线与实战指南` | **语言**: `Python`
+- **⭐ Stars**: `380,224` | **二级分类**: 📖 `学习路线与实战指南` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `design` `design-patterns` `design-system` `development` `interview`
 - **📝 中文介绍**: 基于 Python 构建：Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. （技术标签: design, design-patterns, design-system）。
 - **✨ 核心功能与亮点**:
   - 【学习路线与实战指南】专精领域：专注解决 学习路线与实战指南 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 380,099）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 380,224）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook)
-- **⭐ Stars**: `104,496` | **二级分类**: 📖 `学习路线与实战指南` | **语言**: `Unknown`
+- **⭐ Stars**: `104,525` | **二级分类**: 📖 `学习路线与实战指南` | **语言**: `Unknown`
 - **🏷️ 标签**: `chinese` `cookbook` `cooking` `dishes` `recipes` `GUI/WebUI`
 - **📝 中文介绍**: 基于 多语言 构建：Programmer's guide about how to cook at home. （技术标签: chinese, cookbook, cooking）。
 - **✨ 核心功能与亮点**:
   - 【学习路线与实战指南】专精领域：专注解决 学习路线与实战指南 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 104,496）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 104,525）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn)
-- **⭐ Stars**: `68,442` | **二级分类**: 📖 `学习路线与实战指南` | **语言**: `Python`
+- **⭐ Stars**: `68,458` | **二级分类**: 📖 `学习路线与实战指南` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `data-analysis` `data-science` `machine-learning` `statistics`
 - **📝 中文介绍**: 基于 Python 构建：scikit-learn: machine learning in Python （技术标签: data-analysis, data-science, machine-learning）。
 - **✨ 核心功能与亮点**:
   - 【学习路线与实战指南】专精领域：专注解决 学习路线与实战指南 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 68,442）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 68,458）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 4. [aymericdamien/TensorFlow-Examples](https://github.com/aymericdamien/TensorFlow-Examples)
-- **⭐ Stars**: `43,730` | **二级分类**: 📖 `学习路线与实战指南` | **语言**: `Jupyter Notebook`
+- **⭐ Stars**: `43,729` | **二级分类**: 📖 `学习路线与实战指南` | **语言**: `Jupyter Notebook`
 - **🏷️ 标签**: `Jupyter Notebook` `deep-learning` `examples` `machine-learning` `python` `tensorflow`
 - **📝 中文介绍**: 基于 Jupyter Notebook 构建：TensorFlow Tutorial and Examples for Beginners (support TF v1 & v2) （技术标签: deep-learning, examples, machine-learning）。
 - **✨ 核心功能与亮点**:
   - 【学习路线与实战指南】专精领域：专注解决 学习路线与实战指南 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 43,730）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 43,729）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 5. [pypa/sampleproject](https://github.com/pypa/sampleproject)
 - **⭐ Stars**: `5,229` | **二级分类**: 📖 `学习路线与实战指南` | **语言**: `Python`
