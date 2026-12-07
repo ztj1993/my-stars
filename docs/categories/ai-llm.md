@@ -17,264 +17,264 @@
 ## 1. 🤖 智能体与工作流 (36 个项目)
 
 ### 1. [affaan-m/ECC](https://github.com/affaan-m/ECC)
-- **⭐ Stars**: `317,240` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `JavaScript`
+- **⭐ Stars**: `317,830` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `JavaScript`
 - **🏷️ 标签**: `JavaScript` `ai-agents` `anthropic` `claude` `claude-code` `developer-tools`
 - **📝 中文介绍**: agent harness performance optimization system. Skills, instincts, memory, 安全, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 JavaScript 打造，代码规范健壮，支持热重载与模块化组装
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 317,240）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 317,830）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
-- **⭐ Stars**: `268,599` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
+- **⭐ Stars**: `268,830` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `ai` `ai-agent` `ai-agents` `anthropic` `chatgpt`
 - **📝 中文介绍**: 基于 Python 构建：agent that grows with you （技术标签: ai, ai-agent, ai-agents）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 268,599）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 268,830）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [langgenius/dify](https://github.com/langgenius/dify)
-- **⭐ Stars**: `162,489` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
+- **⭐ Stars**: `162,547` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `agent` `agentic-ai` `agentic-framework` `agentic-workflow` `ai`
 - **📝 中文介绍**: 基于 Python 构建：Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. （技术标签: agent, agentic-ai, agentic-framework）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 162,489）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 162,547）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 4. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
-- **⭐ Stars**: `159,540` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
+- **⭐ Stars**: `160,049` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `ai-skills` `antigravity` `claude` `claude-code` `codex`
 - **📝 中文介绍**: 基于 Python 构建：AI skill that provides design intelligence for building professional UI/UX across multiple platforms. （技术标签: ai-skills, antigravity, claude）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 159,540）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 160,049）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 5. [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
-- **⭐ Stars**: `159,375` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Rust`
+- **⭐ Stars**: `159,558` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Rust`
 - **🏷️ 标签**: `Rust` `ai-tools` `claude-code` `codex` `deepseek-harness` `desktop-app`
 - **📝 中文介绍**: 跨平台 desktop 一站式 助手 for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 极致性能：使用 Rust 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 159,375）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 159,558）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 6. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
-- **⭐ Stars**: `157,486` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
+- **⭐ Stars**: `157,918` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `ai-agents` `antigravity` `ast` `claude-code` `code-analysis`
 - **📝 中文介绍**: Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini 命令行工具: local deterministic AST parsing, every edge explained, no vector store.
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 157,486）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 157,918）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 7. [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
-- **⭐ Stars**: `147,014` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
+- **⭐ Stars**: `147,102` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `agents` `llms` `rag` `LLM`
 - **📝 中文介绍**: 100+ AI Agents, Agent Skills and RAG Apps - Free and 开源.
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 147,014）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 147,102）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 8. [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
-- **⭐ Stars**: `125,485` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `125,652` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `agent` `finance` `llm` `multiagent` `trading`
 - **📝 中文介绍**: 基于 TypeScript 构建：TradingAgents: Towards Agentic Finance Research （技术标签: agent, finance, llm）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 125,485）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 125,652）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 9. [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)
-- **⭐ Stars**: `95,573` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `95,690` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `antigravity-skills` `business-knowledge` `claude-code` `claude-skills` `codebase-analysis`
 - **📝 中文介绍**: Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini 命令行工具, and more.
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 95,573）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 95,690）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 10. [666ghj/MiroFish](https://github.com/666ghj/MiroFish)
-- **⭐ Stars**: `87,694` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
+- **⭐ Stars**: `87,761` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `agent-memory` `financial-forecasting` `future-prediction` `knowledge-graph` `llms`
 - **📝 中文介绍**: A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 87,694）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 87,761）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 11. [lobehub/lobehub](https://github.com/lobehub/lobehub)
-- **⭐ Stars**: `86,457` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `86,483` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `agent` `agent-collaboration` `agent-harness` `loop-engineering` `mcp`
 - **📝 中文介绍**: 基于 TypeScript 构建：🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week. （技术标签: agent, agent-collaboration, agent-harness）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 86,457）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 86,483）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 12. [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)
-- **⭐ Stars**: `76,213` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
+- **⭐ Stars**: `76,485` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `a-stock` `ai-agent` `aigc` `llm` `quant`
 - **📝 中文介绍**: LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 76,213）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 76,485）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 13. [BerriAI/litellm](https://github.com/BerriAI/litellm)
-- **⭐ Stars**: `64,568` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
+- **⭐ Stars**: `64,637` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `ai-gateway` `anthropic` `azure-openai` `bedrock` `gateway`
 - **📝 中文介绍**: fastest, litest AI 网关. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 64,568）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 64,637）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 14. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)
-- **⭐ Stars**: `54,163` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `54,194` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `agent-skills` `agent-workspace` `agentic-workspace` `ai-agents` `ai-models`
 - **📝 中文介绍**: 基于 TypeScript 构建：Your AI workspace for models, agents, and productivity. （技术标签: agent-skills, agent-workspace, agentic-workspace）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 54,163）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 54,194）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 15. [ToolJet/ToolJet](https://github.com/ToolJet/ToolJet)
-- **⭐ Stars**: `41,364` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `HTML`
+- **⭐ Stars**: `41,369` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `HTML`
 - **🏷️ 标签**: `HTML` `ai-app-builder` `docker` `internal-applications` `internal-project` `internal-tool`
 - **📝 中文介绍**: 开源 foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 容器化就绪：内置 Dockerfile 与容器编排模板，方便一键部署上线与集群扩容
-  - 超高人气（★ 41,364）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 41,369）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 16. [alibaba/nacos](https://github.com/alibaba/nacos)
-- **⭐ Stars**: `33,559` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Java`
+- **⭐ Stars**: `33,564` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Java`
 - **🏷️ 标签**: `Java` `a2a-registry` `agent` `ai-registry` `configuration-management` `distributed-configuration`
 - **📝 中文介绍**: 基于 Java 构建：easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications. （技术标签: a2a-registry, agent, ai-registry）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 企业级稳健架构：基于 Java 企业级生态，具备成熟的依赖生态与严谨的类型系统
   - 容器化就绪：内置 Dockerfile 与容器编排模板，方便一键部署上线与集群扩容
-  - 超高人气（★ 33,559）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 33,564）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 17. [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN)
-- **⭐ Stars**: `33,205` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
+- **⭐ Stars**: `33,227` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `LLM`
 - **📝 中文介绍**: 基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 33,205）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 33,227）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 18. [conductor-oss/conductor](https://github.com/conductor-oss/conductor)
-- **⭐ Stars**: `32,535` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Java`
-- **🏷️ 标签**: `Java` `distributed-systems` `durable-execution` `grpc` `javascript` `microservice-orchestration`
-- **📝 中文介绍**: Conductor is an event driven agentic 工作流 引擎 providing durable and highly resilient execution 引擎 for applications and AI Agents。
+- **⭐ Stars**: `32,541` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Java`
+- **🏷️ 标签**: `Java` `agent-framework` `agent-orchestration` `agentic-workflow` `distributed-systems` `durable-execution`
+- **📝 中文介绍**: Durable 工作流 and agent 编排. 开源 durable execution for workflows, microservices, and AI agents. Created at Netflix.
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 企业级稳健架构：基于 Java 企业级生态，具备成熟的依赖生态与严谨的类型系统
-  - 标准化 API 支持：提供完善的 RESTful / gRPC 接口与清晰的接口文档规范
-  - 超高人气（★ 32,535）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
+  - 超高人气（★ 32,541）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 19. [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)
-- **⭐ Stars**: `31,215` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Unknown`
+- **⭐ Stars**: `31,227` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Unknown`
 - **🏷️ 标签**: `agent` `ai` `artificial-intelligence` `autogpt` `autonomous-agents` `awesome`
 - **📝 中文介绍**: 基于 多语言 构建：list of AI autonomous agents （技术标签: agent, ai, artificial-intelligence）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 31,215）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 31,227）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 20. [getpaseo/paseo](https://github.com/getpaseo/paseo)
-- **⭐ Stars**: `27,216` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `27,315` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `ade` `agents` `android` `claude-code` `codex`
 - **📝 中文介绍**: 基于 TypeScript 构建：Orchestrate multiple coding agents from desktop and mobile （技术标签: ade, agents, android）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 27,216）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 27,315）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 21. [RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code)
-- **⭐ Stars**: `24,224` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `24,226` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `LLM`
 - **📝 中文介绍**: 基于 TypeScript 构建：Roo Code gives you a whole dev team of AI agents in your code editor.
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 24,224）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 24,226）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 22. [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader)
-- **⭐ Stars**: `23,488` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
+- **⭐ Stars**: `23,504` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `LLM`
 - **📝 中文介绍**: 基于 Python 构建："AI-Trader: 100% Fully-Automated Agent-Native Trading"。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 23,488）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 23,504）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 23. [micro/go-micro](https://github.com/micro/go-micro)
-- **⭐ Stars**: `23,076` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Go`
+- **⭐ Stars**: `23,074` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Go`
 - **🏷️ 标签**: `Go` `golang` `micro` `LLM`
 - **📝 中文介绍**: 框架 for agents, tools and services。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 极致性能：使用 Go 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 23,076）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 23,074）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 24. [mickael-kerjean/filestash](https://github.com/mickael-kerjean/filestash)
-- **⭐ Stars**: `14,957` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Go`
+- **⭐ Stars**: `14,961` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Go`
 - **🏷️ 标签**: `Go` `archiving` `azure` `dms` `dropbox` `edrms`
 - **📝 中文介绍**: 基于 Go 构建：:file_folder: Universal File Management Platform (for humans and agents) （技术标签: archiving, azure, dms）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 极致性能：使用 Go 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 14,957）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 14,961）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 25. [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway)
-- **⭐ Stars**: `13,483` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `13,486` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `ai-gateway` `gateway` `generative-ai` `hacktoberfest` `langchain`
 - **📝 中文介绍**: blazing fast AI 网关 with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 13,483）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 13,486）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 26. [codexu/note-gen](https://github.com/codexu/note-gen)
-- **⭐ Stars**: `13,095` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `13,097` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `agent` `ai-notes` `knowledge-base` `knowledge-management` `llm`
 - **📝 中文介绍**: 基于 TypeScript 构建：Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI. （技术标签: agent, ai-notes, knowledge-base）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 13,095）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 13,097）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 27. [Justson/AgentWeb](https://github.com/Justson/AgentWeb)
 - **⭐ Stars**: `9,440` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Java`
@@ -287,74 +287,74 @@
   - 热门高星（★ 9,440）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 28. [Helicone/helicone](https://github.com/Helicone/helicone)
-- **⭐ Stars**: `6,304` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `6,306` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `agent-monitoring` `analytics` `evaluation` `gpt` `langchain`
 - **📝 中文介绍**: 🧊 开源 LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 热门高星（★ 6,304）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 6,306）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 29. [Waishnav/devspace](https://github.com/Waishnav/devspace)
-- **⭐ Stars**: `5,592` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `5,593` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `agent-orchestration` `chatgpt` `claude` `claude-code` `codex`
 - **📝 中文介绍**: 基于 TypeScript 构建：Minimal Coding Agent Harness on MCP for ChatGPT, Claude, Hermes, Grok Bot, OpenClaw （技术标签: agent-orchestration, chatgpt, claude）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 5,592）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 5,593）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 30. [ag2ai/ag2](https://github.com/ag2ai/ag2)
-- **⭐ Stars**: `5,107` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
+- **⭐ Stars**: `5,110` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `a2a` `ag2` `agent-framework` `agentic` `agentic-ai`
 - **📝 中文介绍**: AG2 (formerly AutoGen): The 开源 AgentOS.Join us at: https://discord.gg/sNGSwQME3x。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 热门高星（★ 5,107）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 5,110）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 31. [virtio-win/kvm-guest-drivers-windows](https://github.com/virtio-win/kvm-guest-drivers-windows)
-- **⭐ Stars**: `2,775` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `C`
+- **⭐ Stars**: `2,776` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `C`
 - **🏷️ 标签**: `C` `c-plus-plus` `drivers` `guest` `guest-agent` `kernel-driver`
 - **📝 中文介绍**: 基于 C 构建：Windows paravirtualized drivers for QEMU\KVM （技术标签: c, c-plus-plus, drivers）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 极致性能：使用 C 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 2,775）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 2,776）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 32. [yyjeqhc/webcodex](https://github.com/yyjeqhc/webcodex)
-- **⭐ Stars**: `2,566` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Rust`
+- **⭐ Stars**: `2,577` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Rust`
 - **🏷️ 标签**: `Rust` `agent` `chatgpt` `claude` `claude-code` `codex`
 - **📝 中文介绍**: 基于 Rust 构建：Give cloud AI agents a real development environment on your own machines. （技术标签: agent, chatgpt, claude）。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 极致性能：使用 Rust 原生编写，单二进制分发，内存占用低且启动迅速
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 热门高星（★ 2,566）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 2,577）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 33. [ddcat-ai/open-ai-canvas](https://github.com/ddcat-ai/open-ai-canvas)
-- **⭐ Stars**: `2,187` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `2,202` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `LLM`
 - **📝 中文介绍**: 【影策】立志做好一个能让 个人OPC/团队/企业 放心并且免费的企业级画布系统，面向 AI 影视创作的开源无限画布工作台，集成多模态生成、分镜编排、素材管理与 Agent 工作流。
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 2,187）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 2,202）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 34. [phodal/routa](https://github.com/phodal/routa)
-- **⭐ Stars**: `1,848` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
+- **⭐ Stars**: `1,849` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `LLM` `GUI/WebUI`
 - **📝 中文介绍**: Workspace-first multi-agent coordination platform for AI development, with shared Specs, Kanban 编排, and MCP/ACP/ A2A support across web and desktop.
 - **✨ 核心功能与亮点**:
   - 【智能体与工作流】专精领域：专注解决 智能体与工作流 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 1,848）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 1,849）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 35. [run-bigpig/jcp](https://github.com/run-bigpig/jcp)
 - **⭐ Stars**: `1,317` | **二级分类**: 🤖 `智能体与工作流` | **语言**: `Go`
@@ -380,54 +380,54 @@
 ## 2. 💬 大模型应用与客户端 (25 个项目)
 
 ### 1. [openclaw/openclaw](https://github.com/openclaw/openclaw)
-- **⭐ Stars**: `395,715` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `TypeScript`
+- **⭐ Stars**: `395,753` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `ai` `assistant` `crustacean` `molty` `openclaw`
 - **📝 中文介绍**: 基于 TypeScript 构建：AI that really does things. Any OS. Any Platform. The lobster way. 🦞 （技术标签: ai, assistant, crustacean）。
 - **✨ 核心功能与亮点**:
   - 【大模型应用与客户端】专精领域：专注解决 大模型应用与客户端 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 395,715）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 395,753）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)
-- **⭐ Stars**: `60,126` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Go`
+- **⭐ Stars**: `60,200` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Go`
 - **🏷️ 标签**: `Go` `antigravity` `claude` `claude-code` `codex` `devin`
 - **📝 中文介绍**: 基于 Go 构建：Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API （技术标签: antigravity, claude, claude-code）。
 - **✨ 核心功能与亮点**:
   - 【大模型应用与客户端】专精领域：专注解决 大模型应用与客户端 场景下的核心需求与工程实践
   - 极致性能：使用 Go 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 60,126）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 60,200）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api)
-- **⭐ Stars**: `47,054` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Go`
+- **⭐ Stars**: `47,083` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Go`
 - **🏷️ 标签**: `Go` `2api` `antigravity2api` `cc2api` `claude` `claude-code`
 - **📝 中文介绍**: Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
 - **✨ 核心功能与亮点**:
   - 【大模型应用与客户端】专精领域：专注解决 大模型应用与客户端 场景下的核心需求与工程实践
   - 极致性能：使用 Go 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 47,054）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 47,083）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 4. [python-telegram-bot/python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot)
-- **⭐ Stars**: `29,630` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Python`
+- **⭐ Stars**: `29,632` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `bot` `chatbot` `framework` `telegram`
 - **📝 中文介绍**: 基于 Python 构建：We have made you a wrapper you can't refuse （技术标签: bot, chatbot, framework）。
 - **✨ 核心功能与亮点**:
   - 【大模型应用与客户端】专精领域：专注解决 大模型应用与客户端 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 29,630）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 29,632）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 5. [mlc-ai/web-llm](https://github.com/mlc-ai/web-llm)
-- **⭐ Stars**: `19,442` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `TypeScript`
+- **⭐ Stars**: `19,444` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `chatgpt` `deep-learning` `language-model` `llm` `tvm`
 - **📝 中文介绍**: 高性能 In-browser LLM Inference 引擎。
 - **✨ 核心功能与亮点**:
   - 【大模型应用与客户端】专精领域：专注解决 大模型应用与客户端 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 19,442）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 19,444）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 6. [mockery/mockery](https://github.com/mockery/mockery)
 - **⭐ Stars**: `10,723` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `PHP`
@@ -450,14 +450,14 @@
   - 超高人气（★ 10,355）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 8. [basketikun/chatgpt2api](https://github.com/basketikun/chatgpt2api)
-- **⭐ Stars**: `7,076` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Go`
+- **⭐ Stars**: `7,080` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Go`
 - **🏷️ 标签**: `Go` `LLM` `API`
 - **📝 中文介绍**: ChatGPT 官网接口纯协议逆向实现，Go 语言编写，高并发、低内存、高性能。指纹级请求还原，支持 GPT-Image-2.6 生图/改图、GIF 动图、文本模型与语音合成/转写，兼容 OpenAI 接口协议，在线批量生图，号池管理，支持导入 CPA、sub2api 号池，可接入 Cherry Studio、New API 等软件。
 - **✨ 核心功能与亮点**:
   - 【大模型应用与客户端】专精领域：专注解决 大模型应用与客户端 场景下的核心需求与工程实践
   - 极致性能：使用 Go 原生编写，单二进制分发，内存占用低且启动迅速
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 7,076）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 7,080）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 9. [zxlie/FeHelper](https://github.com/zxlie/FeHelper)
 - **⭐ Stars**: `5,691` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `JavaScript`
@@ -480,14 +480,14 @@
   - 热门高星（★ 4,029）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 11. [Sophomoresty/gemini-web2api](https://github.com/Sophomoresty/gemini-web2api)
-- **⭐ Stars**: `3,668` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Python`
+- **⭐ Stars**: `3,671` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `API`
 - **📝 中文介绍**: Convert Google Gemini web into OpenAI-compatible API. Zero auth, 跨平台, single file.
 - **✨ 核心功能与亮点**:
   - 【大模型应用与客户端】专精领域：专注解决 大模型应用与客户端 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 3,668）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 3,671）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 12. [dreamfactorysoftware/dreamfactory](https://github.com/dreamfactorysoftware/dreamfactory)
 - **⭐ Stars**: `1,793` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Shell`
@@ -530,14 +530,14 @@
   - 精选实用工具（★ 873）：针对特定垂直场景设计，解决痛点需求，小巧精悍
 
 ### 16. [aio-libs/aiomonitor](https://github.com/aio-libs/aiomonitor)
-- **⭐ Stars**: `777` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Python`
+- **⭐ Stars**: `778` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `async-await` `asyncio` `mypy` `uvloop`
 - **📝 中文介绍**: 基于 Python 构建：aiomonitor is module that adds monitor and python REPL capabilities for asyncio application （技术标签: async-await, asyncio, mypy）。
 - **✨ 核心功能与亮点**:
   - 【大模型应用与客户端】专精领域：专注解决 大模型应用与客户端 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 精选实用工具（★ 777）：针对特定垂直场景设计，解决痛点需求，小巧精悍
+  - 精选实用工具（★ 778）：针对特定垂直场景设计，解决痛点需求，小巧精悍
 
 ### 17. [Hurricane0698/novelwriter](https://github.com/Hurricane0698/novelwriter)
 - **⭐ Stars**: `315` | **二级分类**: 💬 `大模型应用与客户端` | **语言**: `Python`
@@ -633,34 +633,34 @@
 ## 3. 🧠 模型微调与底层工具 (8 个项目)
 
 ### 1. [songquanpeng/one-api](https://github.com/songquanpeng/one-api)
-- **⭐ Stars**: `37,526` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `JavaScript`
+- **⭐ Stars**: `37,532` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `JavaScript`
 - **🏷️ 标签**: `JavaScript` `api` `api-gateway` `azure-openai-api` `chatgpt` `claude`
 - **📝 中文介绍**: LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.
 - **✨ 核心功能与亮点**:
   - 【模型微调与底层工具】专精领域：专注解决 模型微调与底层工具 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 JavaScript 打造，代码规范健壮，支持热重载与模块化组装
   - 标准化 API 支持：提供完善的 RESTful / gRPC 接口与清晰的接口文档规范
-  - 超高人气（★ 37,526）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 37,532）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [JaidedAI/EasyOCR](https://github.com/JaidedAI/EasyOCR)
-- **⭐ Stars**: `30,199` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `Python`
+- **⭐ Stars**: `30,197` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `cnn` `crnn` `data-mining` `deep-learning` `easyocr`
 - **📝 中文介绍**: 基于 Python 构建：Ready-to-use OCR with 80+ supported languages and all popular writing scripts including Latin, Chinese, Arabic, Devanagari, Cyrillic and etc. （技术标签: cnn, crnn, data-mining）。
 - **✨ 核心功能与亮点**:
   - 【模型微调与底层工具】专精领域：专注解决 模型微调与底层工具 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 30,199）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 30,197）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [dragen1860/Deep-Learning-with-TensorFlow-book](https://github.com/dragen1860/Deep-Learning-with-TensorFlow-book)
-- **⭐ Stars**: `13,197` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `Jupyter Notebook`
+- **⭐ Stars**: `13,196` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `Jupyter Notebook`
 - **🏷️ 标签**: `Jupyter Notebook` `book` `deeplearning` `machinelearning` `opensource` `python`
 - **📝 中文介绍**: 深度学习入门开源书，基于TensorFlow 2.0案例实战。Open source Deep Learning book, based on TensorFlow 2.0 framework.
 - **✨ 核心功能与亮点**:
   - 【模型微调与底层工具】专精领域：专注解决 模型微调与底层工具 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 13,197）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 13,196）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 4. [bentoml/OpenLLM](https://github.com/bentoml/OpenLLM)
 - **⭐ Stars**: `12,622` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `Python`
@@ -673,24 +673,24 @@
   - 超高人气（★ 12,622）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 5. [artidoro/qlora](https://github.com/artidoro/qlora)
-- **⭐ Stars**: `11,076` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `Jupyter Notebook`
+- **⭐ Stars**: `11,077` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `Jupyter Notebook`
 - **🏷️ 标签**: `Jupyter Notebook` `LLM`
 - **📝 中文介绍**: 基于 Jupyter Notebook 构建：QLoRA: Efficient Finetuning of Quantized LLMs。
 - **✨ 核心功能与亮点**:
   - 【模型微调与底层工具】专精领域：专注解决 模型微调与底层工具 场景下的核心需求与工程实践
   - 技术栈友好：灵活适配多种技术环境，支持容器化与多平台部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 11,076）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 11,077）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 6. [mindee/doctr](https://github.com/mindee/doctr)
-- **⭐ Stars**: `6,450` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `Python`
+- **⭐ Stars**: `6,451` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `deep-learning` `document-parsing` `document-recognition` `documentai` `layout-analysis`
 - **📝 中文介绍**: docTR (Document Text Recognition) - a seamless, high-performing & accessible 库 for OCR-related tasks powered by Deep Learning. Ongoing development and maintenance by t2k.
 - **✨ 核心功能与亮点**:
   - 【模型微调与底层工具】专精领域：专注解决 模型微调与底层工具 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 6,450）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 6,451）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 7. [APIParkLab/APIPark](https://github.com/APIParkLab/APIPark)
 - **⭐ Stars**: `1,824` | **二级分类**: 🧠 `模型微调与底层工具` | **语言**: `TypeScript`
@@ -716,54 +716,54 @@
 ## 4. 🎬 AI 生成与短剧/多模态 (7 个项目)
 
 ### 1. [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
-- **⭐ Stars**: `147,744` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `Python`
+- **⭐ Stars**: `148,091` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm`
 - **📝 中文介绍**: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 - **✨ 核心功能与亮点**:
   - 【AI 生成与短剧/多模态】专精领域：专注解决 AI 生成与短剧/多模态 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 147,744）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 148,091）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [tt-a1i/archify](https://github.com/tt-a1i/archify)
-- **⭐ Stars**: `103,910` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `JavaScript`
+- **⭐ Stars**: `104,696` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `JavaScript`
 - **🏷️ 标签**: `JavaScript` `agent-skills` `ai-agents` `architecture-diagram` `claude-code` `claude-skills`
 - **📝 中文介绍**: 基于 JavaScript 构建：Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. （技术标签: agent-skills, ai-agents, architecture-diagram）。
 - **✨ 核心功能与亮点**:
   - 【AI 生成与短剧/多模态】专精领域：专注解决 AI 生成与短剧/多模态 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 JavaScript 打造，代码规范健壮，支持热重载与模块化组装
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 103,910）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 104,696）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book)
-- **⭐ Stars**: `60,878` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `Python`
+- **⭐ Stars**: `60,949` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `agent` `agent-memory` `ai-agent` `book` `coding-agent`
 - **📝 中文介绍**: 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码。
 - **✨ 核心功能与亮点**:
   - 【AI 生成与短剧/多模态】专精领域：专注解决 AI 生成与短剧/多模态 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - AI 智能体集成：支持多模型对接（OpenAI、Claude、本地模型等）与灵活 Prompt 编排
-  - 超高人气（★ 60,878）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 60,949）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 4. [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app)
-- **⭐ Stars**: `23,755` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `TypeScript`
+- **⭐ Stars**: `23,826` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript` `ai-agents` `ai-comic` `ai-content-creation` `ai-filmmaking` `ai-short-drama`
 - **📝 中文介绍**: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.
 - **✨ 核心功能与亮点**:
   - 【AI 生成与短剧/多模态】专精领域：专注解决 AI 生成与短剧/多模态 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 23,755）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 23,826）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 5. [chatfire-AI/huobao-drama](https://github.com/chatfire-AI/huobao-drama)
-- **⭐ Stars**: `18,234` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `TypeScript`
+- **⭐ Stars**: `18,261` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `TypeScript`
 - **🏷️ 标签**: `TypeScript`
 - **📝 中文介绍**: 🎬 火宝短剧 - 基于AI的一站式短剧生成平台 《一句话生成完整短剧，从剧本到成片全自动化》 Huobao Drama - An AI-Powered End-to-End Short Drama Generator "One Sentence to Complete Drama: Fully Automated from Script to Final Video"。
 - **✨ 核心功能与亮点**:
   - 【AI 生成与短剧/多模态】专精领域：专注解决 AI 生成与短剧/多模态 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 TypeScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 18,234）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 18,261）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 6. [steven2358/awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai)
 - **⭐ Stars**: `12,886` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `Unknown`
@@ -776,27 +776,27 @@
   - 超高人气（★ 12,886）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 7. [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills)
-- **⭐ Stars**: `7,509` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `JavaScript`
+- **⭐ Stars**: `7,529` | **二级分类**: 🎬 `AI 生成与短剧/多模态` | **语言**: `JavaScript`
 - **🏷️ 标签**: `JavaScript` `LLM`
 - **📝 中文介绍**: AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜。
 - **✨ 核心功能与亮点**:
   - 【AI 生成与短剧/多模态】专精领域：专注解决 AI 生成与短剧/多模态 场景下的核心需求与工程实践
   - 类型安全与组件生态：基于 JavaScript 打造，代码规范健壮，支持热重载与模块化组装
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 7,509）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 7,529）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 
 ## 5. 🎙️ 语音识别与音频处理 (3 个项目)
 
 ### 1. [QwenAudio/CosyVoice](https://github.com/QwenAudio/CosyVoice)
-- **⭐ Stars**: `24,651` | **二级分类**: 🎙️ `语音识别与音频处理` | **语言**: `Python`
+- **⭐ Stars**: `24,659` | **二级分类**: 🎙️ `语音识别与音频处理` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `audio-generation` `cantonese` `chatbot` `chatgpt` `chinese`
 - **📝 中文介绍**: Multi-lingual large voice generation model, providing inference, training and deployment 全栈 ability.
 - **✨ 核心功能与亮点**:
   - 【语音识别与音频处理】专精领域：专注解决 语音识别与音频处理 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 24,651）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 24,659）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [kaldi-asr/kaldi](https://github.com/kaldi-asr/kaldi)
 - **⭐ Stars**: `15,516` | **二级分类**: 🎙️ `语音识别与音频处理` | **语言**: `Shell`
@@ -809,12 +809,12 @@
   - 超高人气（★ 15,516）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [modelscope/modelscope](https://github.com/modelscope/modelscope)
-- **⭐ Stars**: `9,250` | **二级分类**: 🎙️ `语音识别与音频处理` | **语言**: `Python`
+- **⭐ Stars**: `9,254` | **二级分类**: 🎙️ `语音识别与音频处理` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `cv` `deep-learning` `machine-learning` `multi-modal` `nlp`
 - **📝 中文介绍**: 基于 Python 构建：ModelScope: bring the notion of Model-as-a-Service to life. （技术标签: cv, deep-learning, machine-learning）。
 - **✨ 核心功能与亮点**:
   - 【语音识别与音频处理】专精领域：专注解决 语音识别与音频处理 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 9,250）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 9,254）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
