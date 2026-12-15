@@ -25,24 +25,24 @@
   - 超高人气（★ 21,834）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 2. [1N3/Sn1per](https://github.com/1N3/Sn1per)
-- **⭐ Stars**: `11,642` | **二级分类**: 🛡️ `网络安全攻防与审计` | **语言**: `Shell`
+- **⭐ Stars**: `11,645` | **二级分类**: 🛡️ `网络安全攻防与审计` | **语言**: `Shell`
 - **🏷️ 标签**: `Shell` `attack-surface` `attack-surface-management` `attacksurface` `bugbounty-platform` `cybersecurity`
 - **📝 中文介绍**: Automated penetration 测试 & attack surface management platform. Recon, scan, exploit, report - 600+ exploits, 90+ integrations, 10K+ detections.
 - **✨ 核心功能与亮点**:
   - 【网络安全攻防与审计】专精领域：专注解决 网络安全攻防与审计 场景下的核心需求与工程实践
   - 脚本化一键执行：跨环境无缝适配，免复杂安装配置，支持一键自动化脚本部署
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 超高人气（★ 11,642）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
+  - 超高人气（★ 11,645）：业界知名标杆项目，拥有庞大社区活跃度与广泛生产实战检验
 
 ### 3. [pyca/cryptography](https://github.com/pyca/cryptography)
-- **⭐ Stars**: `7,883` | **二级分类**: 🛡️ `网络安全攻防与审计` | **语言**: `Python`
+- **⭐ Stars**: `7,884` | **二级分类**: 🛡️ `网络安全攻防与审计` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `cryptography`
 - **📝 中文介绍**: 基于 Python 构建：cryptography is a package designed to expose cryptographic primitives and recipes to Python developers. （技术标签: cryptography, python）。
 - **✨ 核心功能与亮点**:
   - 【网络安全攻防与审计】专精领域：专注解决 网络安全攻防与审计 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 7,883）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 7,884）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 4. [hacklcx/HFish](https://github.com/hacklcx/HFish)
 - **⭐ Stars**: `4,562` | **二级分类**: 🛡️ `网络安全攻防与审计` | **语言**: `Unknown`
@@ -65,14 +65,14 @@
   - 热门高星（★ 3,945）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 6. [flipkart-incubator/Astra](https://github.com/flipkart-incubator/Astra)
-- **⭐ Stars**: `2,677` | **二级分类**: 🛡️ `网络安全攻防与审计` | **语言**: `Python`
+- **⭐ Stars**: `2,678` | **二级分类**: 🛡️ `网络安全攻防与审计` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `ci-cd` `owasp` `penetration-testing` `penetration-testing-framework` `postman-collection`
 - **📝 中文介绍**: Automated 安全 测试 For REST API's。
 - **✨ 核心功能与亮点**:
   - 【网络安全攻防与审计】专精领域：专注解决 网络安全攻防与审计 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 2,677）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 2,678）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 7. [hackerschoice/gsocket](https://github.com/hackerschoice/gsocket)
 - **⭐ Stars**: `1,998` | **二级分类**: 🛡️ `网络安全攻防与审计` | **语言**: `C`
@@ -98,14 +98,14 @@
 ## 2. 🔍 漏洞扫描与渗透测试 (2 个项目)
 
 ### 1. [n1nj4sec/pupy](https://github.com/n1nj4sec/pupy)
-- **⭐ Stars**: `9,011` | **二级分类**: 🔍 `漏洞扫描与渗透测试` | **语言**: `Python`
+- **⭐ Stars**: `9,009` | **二级分类**: 🔍 `漏洞扫描与渗透测试` | **语言**: `Python`
 - **🏷️ 标签**: `Python` `android` `backdoor` `linux` `mac-os` `meterpreter`
 - **📝 中文介绍**: Pupy is an opensource, 跨平台 (Windows, Linux, OSX, Android) C2 and post-exploitation 框架 written in python and C。
 - **✨ 核心功能与亮点**:
   - 【漏洞扫描与渗透测试】专精领域：专注解决 漏洞扫描与渗透测试 场景下的核心需求与工程实践
   - 生态丰富：依托完善的 Python 开源生态，API 接口设计简洁且易于二次扩展
   - 社区活跃与高星支持：在 GitHub 拥有良好社区口碑，持续维护并拥有完整文档
-  - 热门高星（★ 9,011）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
+  - 热门高星（★ 9,009）：经过广泛社区验证的优秀开源方案，文档完善且维护活跃
 
 ### 2. [code-kotis/qr-code-scanner](https://github.com/code-kotis/qr-code-scanner)
 - **⭐ Stars**: `1,056` | **二级分类**: 🔍 `漏洞扫描与渗透测试` | **语言**: `JavaScript`
